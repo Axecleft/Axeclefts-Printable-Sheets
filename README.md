@@ -106,6 +106,8 @@ Blank boxes (deflection, magic and temporary save modifiers, eyes, hair, extra w
   column gets a "Level N (continued)" title. Long lists start on a fresh page when that uses no more paper.
 
 ## Changelog
+### 1.14.2.3
+- **Layouts from other modules:** another module can add its own character sheet layout, through the `axeclefts-printable-sheets.registerLayouts` hook or the API's `registerLayout`. It's offered in the settings and the Actors sidebar menu beside the built-in layouts. A layout's CSS can be a list of files.
 ### 1.14.2.1
 - **Spellbook:** a spell whose short description is only D35E's link to the compendium spell (or has no words) prints its full description instead of a blank.
 - Ships Axecleft's Tools 9.75: no more `InteractionLayer` deprecation warning at Foundry startup. Reported by Gilgalad.
